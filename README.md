@@ -56,7 +56,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 image = np.zeros((500, 500, 3), dtype=np.uint8)
 font = cv2.FONT_HERSHEY_SIMPLEX
-cv2.putText(image, 'Happy   life', (100, 250), font, 1, (255, 255, 255), 2, cv2.LINE_AA)
+cv2.putText(image, 'FREE BIRD', (100, 250), font, 1, (255, 255, 255), 2, cv2.LINE_AA)
 plt.imshow(cv2.cvtColor(image, cv2.COLOR_BGR2RGB))  # Convert BGR to RGB for displaying
 plt.title("Input Image with Text")
 plt.axis('off')
@@ -81,21 +81,21 @@ plt.axis('off')
 # Output:
 Original Image
 
-<img width="561" height="435" alt="image" src="https://github.com/user-attachments/assets/80ff8bdb-a119-4d96-bd40-686c444da024" />
-
+<img width="558" height="442" alt="image" src="https://github.com/user-attachments/assets/9847f971-6de7-4011-baaa-e586ce73fcc9" />
 
 A text image containing characters is displayed. The image serves as the input for morphological processing.
 
 Erosion
 
-<img width="556" height="447" alt="image" src="https://github.com/user-attachments/assets/d146c1c5-c031-4c63-8b3d-db7e1ed85467" />
+<img width="550" height="448" alt="image" src="https://github.com/user-attachments/assets/34bbc3e5-c135-4aec-9082-390cc9c1a3b9" />
 
 
 Original image is displayed. Eroded image is displayed. The thickness of the characters is reduced. Object boundaries shrink inward.
 
 Dilation
 
-<img width="562" height="452" alt="image" src="https://github.com/user-attachments/assets/9d4658fa-4a5a-47d4-bcce-02f754d958a1" />
+<img width="560" height="453" alt="image" src="https://github.com/user-attachments/assets/3296640d-db62-4a46-b399-87e6ac5adeb1" />
+
 
 
 Original image is displayed. Dilated image is displayed. The thickness of the characters increases. Object boundaries expand outward.
